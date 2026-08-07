@@ -1,49 +1,51 @@
-# 侨知坦桑 · Qiaozhi Tanzania
+# Qiaozhi Tanzania · 侨知坦桑
 
-面向坦桑尼亚华人的中文商业信息与服务平台。微信小程序,已上线。
+**English** · [简体中文](README.zh-CN.md)
 
-> 项目展示页。源码为私有仓库。产品与团队介绍见 [ABOUT.md](ABOUT.md)。
+A Chinese-language business intelligence and services platform for the Chinese community in Tanzania. Live WeChat Mini Program.
 
----
-
-## 演示
-
-<a href="assets/demo.mp4"><img src="assets/cover.jpg" width="260" alt="侨知坦桑 演示视频" /></a>
-
-▶︎ [点击播放完整演示](assets/demo.mp4) (2 分钟)
-
-**体验**:微信搜索「**侨知坦桑**」小程序
+> Project showcase. Source code is private. Product and team background: [ABOUT.md](ABOUT.md).
 
 ---
 
-## 产品
+## Demo
 
-为在坦桑尼亚经商、投资、工作的中文用户,提供本地商业资讯、行业洞察、实用工具与企业服务对接。
+<a href="assets/demo.mp4"><img src="assets/cover.jpg" width="260" alt="Qiaozhi Tanzania demo video" /></a>
 
-- **每日快讯** — 本地政策、税务、矿业、贸易、民生资讯
-- **行业洞察** — 市场研究与行业分析报告
-- **实用工具** — 签证、节假日、进口流程、生活成本、法律法规查询
-- **企业服务** — 招聘、项目对接、专业服务资源
-- **AI 决策简报** — 按用户业务生成的定制化资讯简报
+▶︎ [Play full demo](assets/demo.mp4) (2 min)
+
+**Try it**: search for **侨知坦桑** in WeChat Mini Programs
 
 ---
 
-## 技术栈
+## Product
 
-微信小程序原生 · 腾讯云开发 · GitHub Actions · AI 内容生成
+Built for Chinese speakers doing business, investing, or working in Tanzania — local business news, industry research, practical tools, and access to enterprise services.
 
----
-
-## 我的角色
-
-独立完成从 0 到 1 的产品建设:
-
-产品定义 · 信息架构 · UI 设计系统 · 前端开发 · 后端开发 · 数据自动化 · AI 集成 · 支付接入 · 合规与上线
-
-技术之外:定价模型、会员权益设计、法律协议撰写、内容合规策略。
+- **Daily Briefs** — local policy, tax, mining, trade, and civic news
+- **Industry Insights** — market research and sector analysis reports
+- **Practical Tools** — visas, public holidays, import procedures, cost of living, legal lookup
+- **Enterprise Services** — hiring, project matching, professional service network
+- **AI Decision Briefs** — personalized intelligence briefings generated for each user's business
 
 ---
 
-## 联系
+## Stack
+
+WeChat Mini Program (native) · Tencent CloudBase · GitHub Actions · AI content generation
+
+---
+
+## My Role
+
+Built the entire product from zero to launch, solo:
+
+Product definition · Information architecture · UI design system · Frontend · Backend · Data automation · AI integration · Payments · Compliance and release
+
+Beyond engineering: pricing model, membership tier design, legal agreements, content compliance strategy.
+
+---
+
+## Contact
 
 diruiarete@gmail.com

@@ -1,114 +1,116 @@
-# 关于侨知坦桑
+# About Qiaozhi Tanzania
 
-**侨知坦桑（Qiaozhi Tanzania）** — 坦桑尼亚商务信息与企业服务平台
-华人信赖的资讯与服务平台
+**English** · [简体中文](ABOUT.zh-CN.md)
 
----
-
-## 平台简介
-
-侨知坦桑是面向坦桑尼亚华侨华人、中资企业、来坦投资者及本地商业伙伴的信息服务平台，致力于为用户提供坦桑尼亚商务信息、企业服务、本地生活指南和资源对接支持。
-
-我们立足坦桑尼亚本地，关注中坦经贸往来中的真实需求，围绕企业落地、商务考察、市场调研、法律咨询、合作拓展和本地服务等场景，帮助用户更高效地**了解坦桑、进入坦桑、扎根坦桑**。
+**Qiaozhi Tanzania (侨知坦桑)** — business intelligence and enterprise services for Tanzania
+A trusted information and services platform for the Chinese community
 
 ---
 
-## 我们的团队
+## Overview
 
-侨知坦桑由长期深耕坦桑尼亚市场的华人、本地专业人士和跨领域服务团队共同参与建设。团队成员包括：
+Qiaozhi Tanzania serves overseas Chinese communities, Chinese enterprises, inbound investors, and local business partners in Tanzania, providing business intelligence, enterprise services, local living guides, and resource introductions.
 
-- **深耕坦桑近 20 年的华人代表** — 熟悉坦桑尼亚商业环境、华人社群、本地资源和中坦合作场景。
-- **世界 500 强企业前工程师** — 具备成熟的产品规划、用户体验、平台运营和数字化服务能力。
-- **坦桑尼亚本地资深律师** — 熟悉当地法律法规、企业注册、合规经营、合同事务及商业法律服务。
-- **一线实地调研团队** — 长期在本地开展行业调研、实地走访、市场信息收集和项目落地支持。
-
-我们希望通过「**本地经验 + 专业服务 + 数字化平台**」的方式，为用户提供更真实、更高效、更贴近坦桑实际情况的信息与服务。
+We are based in Tanzania and focus on the real needs behind China–Tanzania trade: market entry, business assessment, market research, legal consultation, partnership development, and local services. Our goal is to help users **understand Tanzania, enter Tanzania, and establish themselves in Tanzania** more efficiently.
 
 ---
 
-## 我们的资源
+## Team
 
-侨知坦桑长期关注坦桑尼亚政商学研资源建设，并与本地政府、高校、医疗、法律、企业及商协会等领域保持联系。平台可根据用户需求，协助开展以下资源对接：
+Qiaozhi Tanzania is built by Chinese professionals with deep roots in the Tanzanian market, local specialists, and a cross-disciplinary services team:
 
-| 资源类型 | 说明 |
+- **Chinese representatives with nearly 20 years in Tanzania** — deeply familiar with the local business environment, Chinese community, local resources, and China–Tanzania cooperation.
+- **Former Fortune 500 engineers** — experienced in product planning, user experience, platform operations, and digital services.
+- **Senior Tanzanian lawyers** — versed in local law and regulation, company registration, compliance, contracts, and commercial legal services.
+- **On-the-ground research team** — conducting industry research, site visits, market intelligence gathering, and project implementation support locally.
+
+We combine **local experience + professional services + a digital platform** to deliver information and services that reflect the reality on the ground in Tanzania.
+
+---
+
+## Resources
+
+We maintain long-standing relationships across government, academia, healthcare, legal, business, and trade association circles in Tanzania. Depending on your needs, we can help facilitate introductions:
+
+| Resource type | Description |
 |---|---|
-| **政府及公共事务资源** | 协助对接相关政府部门、行业主管机构及公共事务沟通渠道 |
-| **高校与科研资源** | 可协助连接达累斯萨拉姆大学等本地高校及相关院系资源，支持教育、科研、人才和项目合作 |
-| **医疗与健康资源** | 可协助对接医学院、医院、医疗专家及相关医疗健康合作资源 |
-| **法律与合规资源** | 依托本地资深律师团队，为企业注册、合同审查、投资合规、劳动用工、纠纷处理等提供专业支持 |
-| **商务与产业资源** | 连接本地企业、园区、商协会、供应链资源及潜在合作伙伴，支持市场进入和项目拓展 |
+| **Government and public affairs** | Introductions to relevant government departments, regulators, and public affairs channels |
+| **Universities and research** | Connections to local universities including the University of Dar es Salaam and their departments, supporting education, research, talent, and project collaboration |
+| **Healthcare** | Introductions to medical schools, hospitals, medical specialists, and healthcare partners |
+| **Legal and compliance** | Backed by senior local lawyers — company registration, contract review, investment compliance, labor matters, and dispute resolution |
+| **Business and industry** | Connections to local enterprises, industrial parks, trade associations, supply chain resources, and potential partners for market entry and expansion |
 
-我们重视资源对接的**真实性、专业性和合规性**，所有合作均以正式沟通、合法合规和双方实际需求为基础。
-
----
-
-## 我们提供什么
-
-### 商务信息参考
-整理坦桑尼亚市场、行业、投资、贸易、政策环境和商业机会等相关信息，帮助用户快速了解本地市场。
-
-### 企业落地服务
-围绕企业用人、背调尽调、法律咨询、公司注册、财税服务、办公选址、市场调研、翻译陪同、商务接待等需求，提供本地化支持。
-
-### 高端资源对接
-根据企业项目需求，协助连接坦桑尼亚政府、高校、医疗机构、行业机构、商协会及本地合作伙伴。
-
-### 本地生活指南
-提供在坦工作、生活、出行、通信、医疗、住宿、安全提醒等实用内容，帮助用户更快适应本地环境。
-
-### 市场调研与项目支持
-通过一线调研团队，协助企业了解当地市场、竞品情况、渠道情况、用户需求和合作机会。
+We prioritize **authenticity, professionalism, and compliance** in every introduction. All engagements are based on formal communication, legal compliance, and genuine mutual need.
 
 ---
 
-## 我们服务谁
+## What We Offer
 
-- 准备来坦桑尼亚投资、考察、工作的中国企业和个人；
-- 已经在坦桑尼亚发展的华侨华人和中资企业；
-- 希望了解坦桑尼亚市场机会的中国品牌、制造商和服务机构；
-- 需要本地法律、调研、翻译、商务接待等支持的项目团队；
-- 希望与中资企业和华人社群建立合作的坦桑尼亚本地机构和企业。
+### Business intelligence
+Curated information on Tanzania's markets, industries, investment climate, trade, policy environment, and commercial opportunities.
 
----
+### Market entry services
+Local support for hiring, background checks and due diligence, legal consultation, company registration, tax and accounting, office selection, market research, interpretation, and business hospitality.
 
-## 为什么选择侨知坦桑
+### High-level introductions
+Connections to Tanzanian government bodies, universities, healthcare institutions, industry organizations, trade associations, and local partners, based on your project needs.
 
-**本地经验深** — 团队长期扎根坦桑尼亚，熟悉本地商业文化、政策环境和实际办事流程。
+### Local living guide
+Practical guidance on working and living in Tanzania — transport, telecom, healthcare, accommodation, and safety.
 
-**专业能力强** — 团队覆盖产品、法律、调研、商务服务等多个领域，能够为用户提供综合支持。
-
-**资源连接广** — 平台连接政府、高校、医疗、法律、企业、商协会等多类本地资源，帮助用户提升合作效率。
-
-**服务更落地** — 相比单纯的信息展示，侨知坦桑更关注企业和个人在坦桑尼亚的真实需求，提供从信息获取到资源对接的实际支持。
+### Market research and project support
+Our on-the-ground team helps enterprises understand local markets, competitors, distribution channels, customer needs, and partnership opportunities.
 
 ---
 
-## 平台能力（小程序）
+## Who We Serve
 
-| 模块 | 内容 |
+- Chinese enterprises and individuals preparing to invest, visit, or work in Tanzania
+- Overseas Chinese and Chinese enterprises already operating in Tanzania
+- Chinese brands, manufacturers, and service providers exploring Tanzanian market opportunities
+- Project teams needing local legal, research, translation, or business hospitality support
+- Tanzanian institutions and businesses seeking partnerships with Chinese enterprises and communities
+
+---
+
+## Why Qiaozhi Tanzania
+
+**Deep local experience** — our team is rooted in Tanzania and understands local business culture, policy, and how things actually get done.
+
+**Professional depth** — spanning product, legal, research, and business services, we provide integrated support.
+
+**Broad connections** — the platform links government, academic, healthcare, legal, corporate, and trade association resources.
+
+**Practical, not just informational** — we focus on the real needs of enterprises and individuals in Tanzania, supporting the full path from information to introductions.
+
+---
+
+## Platform Capabilities (Mini Program)
+
+| Module | Content |
 |---|---|
-| **实时数据** | 人民币/美元 兑 坦桑先令汇率、国际金价、达累斯萨拉姆汽油价，附汇率换算器 |
-| **快讯** | 坦桑本地及中坦经贸资讯，保留原文链接与双语对照，标注来源与时间 |
-| **洞察** | 宏观图表、行业简报、深度研究报告 |
-| **工具** | 法律法规查询、节假日、生活成本、落地清单、进口流程、行业准入、项目筹备、旅游季节 |
-| **服务** | 找项目 / 招人才 / 办事需求台，以及「侨知伙伴」专业资源池（税务合规、实地尽调与资产侦察、法律审计等专业服务机构网络） |
+| **Live data** | CNY/USD to Tanzanian Shilling exchange rates, international gold prices, Dar es Salaam fuel prices, with a currency converter |
+| **News** | Tanzanian local and China–Tanzania trade news, with original source links, bilingual comparison, source attribution, and timestamps |
+| **Insights** | Macroeconomic charts, industry briefs, in-depth research reports |
+| **Tools** | Legal lookup, public holidays, cost of living, landing checklist, import procedures, industry entry requirements, project preparation, travel seasons |
+| **Services** | Request desks for projects, hiring, and general needs, plus the "Qiaozhi Partners" professional network (tax compliance, on-site due diligence and asset verification, legal audit, and other professional service firms) |
 
 ---
 
-## 我们的愿景
+## Vision
 
-侨知坦桑希望成为**连接中国与坦桑尼亚的信息桥梁和服务入口**。
+Qiaozhi Tanzania aims to be **the information bridge and service gateway between China and Tanzania**.
 
-我们希望通过专业、真实、实用的内容与服务，帮助更多中国企业了解坦桑尼亚市场，降低出海沟通成本，提升项目落地效率，同时促进中坦之间在经贸、教育、医疗、产业和民间交流等领域的合作。
+Through professional, authentic, and practical content and services, we help more Chinese enterprises understand the Tanzanian market, reduce the friction of going global, and improve project execution — while supporting China–Tanzania cooperation across trade, education, healthcare, industry, and civil exchange.
 
 ---
 
-## 联系与合作
+## Contact
 
-欢迎企业、服务机构、商协会、本地商家、高校机构及项目合作伙伴与我们联系，进行商务合作、服务入驻、项目咨询、资源对接或信息发布。
+We welcome enterprises, service providers, trade associations, local businesses, academic institutions, and project partners for business cooperation, service listings, project consultation, resource introductions, or information publishing.
 
 diruiarete@gmail.com
 
 ---
 
-© 2026 侨知坦桑
+© 2026 Qiaozhi Tanzania
